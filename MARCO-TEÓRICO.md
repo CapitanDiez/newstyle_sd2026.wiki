@@ -1,5 +1,5 @@
 ## **Solución del problema**
-https://github.com/CapitanDiez/newstyle_sd2026/wiki/MARCO-TE%C3%93RICO/_history
+
 El desarrollo de la aplicación se fundamenta en los siguientes conceptos clave:
 
 **Digitalización de Guardarropas:** Proceso de migrar prendas físicas a un entorno digital para maximizar el uso de los recursos textiles existentes y fomentar el consumo sostenible (slow fashion).
