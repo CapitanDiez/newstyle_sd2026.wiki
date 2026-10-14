@@ -30,26 +30,26 @@
 
 # **Requisitos funcionales**
 
-* 1.- El sistema debe permitir registrarse e iniciar sesión.
-* 2.- El sistema debe permitir subir la foto de una prenda y asignarle una categoría.
-* 3.- El sistema debe quitar el fondo de la foto automáticamente.
-* 4.- El sistema debe detectar el color dominante de la prenda.
-* 5.- El sistema debe mostrar el closet filtrado por categoría o color.
-* 6.- El sistema debe generar conjuntos con reglas de color y tipo de prenda.
-* 7.- El sistema debe sugerir el outfit del día según el clima y la ocasión.
-* 8.- El sistema debe registrar qué prendas usó el usuario y cuándo.
-* 9.- El sistema debe mostrar las prendas olvidadas o poco usadas.
-* 10.- El sistema debe calcular cuántos conjuntos nuevos daría una prenda (“¿Debo comprarlo?”).
-* 11.- El sistema debe permitir editar y eliminar prendas.
-* 12.-: El sistema debe permitir borrar la cuenta y todos los datos.
+* RF-01 El sistema debe permitir registrarse e iniciar sesión.
+* RF-02 El sistema debe permitir subir la foto de una prenda y asignarle una categoría.
+* RF-03 El sistema debe quitar el fondo de la foto automáticamente.
+* RF-04 El sistema debe detectar el color dominante de la prenda.
+* RF-05 El sistema debe mostrar el closet filtrado por categoría o color.
+* RF-06 El sistema debe generar conjuntos con reglas de color y tipo de prenda.
+* RF-07 El sistema debe sugerir el outfit del día según el clima y la ocasión.
+* RF-08 El sistema debe registrar qué prendas usó el usuario y cuándo.
+* RF-09 El sistema debe mostrar las prendas olvidadas o poco usadas.
+* RF-10 El sistema debe calcular cuántos conjuntos nuevos daría una prenda (“¿Debo comprarlo?”).
+* RF-11 El sistema debe permitir editar y eliminar prendas.
+* RF-12: El sistema debe permitir borrar la cuenta y todos los datos.
 
 # **Requisitos no funcionales**
 
-* 1.- Rendimiento: generar conjuntos en menos de 3 segundos.
-* 2.- Seguridad: contraseñas cifradas y conexión por HTTPS.
-* 3.- Privacidad: cada usuario solo ve sus propias fotos.
-* 4.- Usabilidad: registrar una prenda en máximo 3 pasos.
-* 5.- Compatibilidad: funcionar en navegador de celular y PC.
-* 6.- Disponibilidad: si falla la API de clima, la app sigue funcionando sin esa sugerencia.
-* 7.- Almacenamiento: comprimir imágenes y limitar su tamaño (por ejemplo, 5 MB).
-* 8.- Mantenibilidad: código organizado (Flask por módulos) y reglas de combinación fáciles de modificar.
+* RNF-01 Rendimiento: generar conjuntos en menos de 3 segundos.
+* RNF-02 Seguridad: contraseñas cifradas y conexión por HTTPS.
+* RNF-03 Privacidad: cada usuario solo ve sus propias fotos.
+* RNF-04 Usabilidad: registrar una prenda en máximo 3 pasos.
+* RNF-05 Compatibilidad: funcionar en navegador de celular y PC.
+* RNF-06 Disponibilidad: si falla la API de clima, la app sigue funcionando sin esa sugerencia.
+* RNF-07 Almacenamiento: comprimir imágenes y limitar su tamaño (por ejemplo, 5 MB).
+* RNF-08 Mantenibilidad: código organizado (Flask por módulos) y reglas de combinación fáciles de modificar.
