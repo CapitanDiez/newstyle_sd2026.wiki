@@ -22,11 +22,11 @@
 * **Entradas:** Foto de la prenda, categoría, ocasión (“entrevista”, “clase”, “salida”), ubicación para el clima y prenda que se quiere comprar.**
 * **Salidas:** Closet organizado, outfits sugeridos, prendas olvidadas, número de conjuntos nuevos que daría una prenda y usos necesarios para que valga la pena.**
 * **Reglas:**
-  Un conjunto no puede tener dos prendas del mismo tipo (no dos pantalones).
-  Los colores se combinan con teoría del color (neutros, análogos, complementarios).
-  Las prendas deben corresponder al clima y a la ocasión.
-  No se debe repetir el mismo outfit muy seguido.
-  El usuario puede borrar todas sus fotos y datos.
+* >  Un conjunto no puede tener dos prendas del mismo tipo (no dos pantalones).
+* >  Los colores se combinan con teoría del color (neutros, análogos, complementarios).
+* >  Las prendas deben corresponder al clima y a la ocasión.
+* >  No se debe repetir el mismo outfit muy seguido.
+* >  El usuario puede borrar todas sus fotos y datos.
 
 # **REQUISITOS FUNCIONALES**
 
@@ -45,11 +45,11 @@
 
 # **REQUISITOS NO FUNCIONALES**
 
- RNF-01 Rendimiento: generar conjuntos en menos de 3 segundos.
- RNF-02 Seguridad: contraseñas cifradas y conexión por HTTPS.
- RNF-03 Privacidad: cada usuario solo ve sus propias fotos.
- RNF-04 Usabilidad: registrar una prenda en máximo 3 pasos.
- RNF-05 Compatibilidad: funcionar en navegador de celular y PC.
- RNF-06 Disponibilidad: si falla la API de clima, la app sigue funcionando sin esa sugerencia.
- RNF-07 Almacenamiento: comprimir imágenes y limitar su tamaño (por ejemplo, 5 MB).
- RNF-08 Mantenibilidad: código organizado (Flask por módulos) y reglas de combinación fáciles de modificar.
+* >  RNF-01 Rendimiento: generar conjuntos en menos de 3 segundos.
+* >  RNF-02 Seguridad: contraseñas cifradas y conexión por HTTPS.
+* >  RNF-03 Privacidad: cada usuario solo ve sus propias fotos.
+* >  RNF-04 Usabilidad: registrar una prenda en máximo 3 pasos.
+* >  RNF-05 Compatibilidad: funcionar en navegador de celular y PC.
+* >  RNF-06 Disponibilidad: si falla la API de clima, la app sigue funcionando sin esa sugerencia.
+* >  RNF-07 Almacenamiento: comprimir imágenes y limitar su tamaño (por ejemplo, 5 MB).
+* >  RNF-08 Mantenibilidad: código organizado (Flask por módulos) y reglas de combinación fáciles de modificar.
