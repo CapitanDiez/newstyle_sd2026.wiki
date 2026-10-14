@@ -18,7 +18,7 @@
 
 # **4. REQUISITOS DE SOFTWARE FUNCIONES, ENTRADAS, SALIDAS Y REGLAS**
 
-* **Funciones:** Registrar prendas, generar conjuntos, filtrar por ocasión y clima, guardar historial de uso, analizar huecos y simular “¿Debo comprarlo?”**
+* **Funciones:** Registrar prendas, generar conjuntos, filtrar por ocasión y clima, guardar historial de uso, analizar huecos y simular “¿Debo comprarlo?”*
 * **Entradas:** Foto de la prenda, categoría, ocasión (“entrevista”, “clase”, “salida”), ubicación para el clima y prenda que se quiere comprar.**
 * **Salidas:** Closet organizado, outfits sugeridos, prendas olvidadas, número de conjuntos nuevos que daría una prenda y usos necesarios para que valga la pena.**
 * **Reglas:**
