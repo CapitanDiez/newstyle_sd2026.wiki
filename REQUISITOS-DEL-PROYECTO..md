@@ -4,7 +4,7 @@
 * **ROI:** El usuario ahorra dinero al no comprar prendas que no combinan; la app podría monetizarse con versión premium o alianzas con tiendas.
 * **Impacto:** Menos compras impulsivas, menos desperdicio textil (consumo responsable) y mejor uso del closet.
 
-# **2. REQUISITOS DE LOS INTERESADOS ¿Qué necesita cada tipo de usuarrio?.**
+# **2. REQUISITOS DE LOS INTERESADOS ¿Qué necesita cada tipo de usuario?.**
 
 * **Usuario final:** Subir prendas rápido, ver su closet, recibir outfits según clima y ocasión, saber si una compra vale la pena y poder borrar sus fotos.
 * **Administrador:** Gestionar categorías y reglas de combinación, revisar errores y monitorear el uso del sistema.
