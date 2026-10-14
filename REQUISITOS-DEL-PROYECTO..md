@@ -10,7 +10,7 @@
 * **Administrador:** Gestionar categorías y reglas de combinación, revisar errores y monitorear el uso del sistema.
 * **Jurado/escuela (si es proyecto):** Que la lógica de combinación sea explicable y el proyecto sea viable.
 
-# **3. REQUISITOS DEL SISTEMA .solución integral.**
+# **3. REQUISITOS DEL SISTEMA solución integral.**
 
 * **HW:** Servidor o hosting para la app web, almacenamiento para imágenes; el usuario usa celular o PC con cámara.
 * **Red:** Conexión a internet para consultar la API de clima y acceder a la app; comunicación segura con HTTPS.
