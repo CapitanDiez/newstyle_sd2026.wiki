@@ -1,24 +1,24 @@
-# **1. REQUISITOS DE NEGOCIO ¿Por qué?.**
+# **1. REQUISITOS DE NEGOCIO ¿Por qué?**
 
 * **Metas:** Ayudar a la gente a aprovechar la ropa que ya tiene, ahorrar tiempo al vestirse y comprar de forma más consciente.
 * **ROI:** El usuario ahorra dinero al no comprar prendas que no combinan; la app podría monetizarse con versión premium o alianzas con tiendas.
 * **Impacto:** Menos compras impulsivas, menos desperdicio textil (consumo responsable) y mejor uso del closet.
 
-# **2. REQUISITOS DE LOS INTERESADOS ¿Qué necesita cada tipo de usuario?.**
+# **2. REQUISITOS DE LOS INTERESADOS ¿Qué necesita cada tipo de usuario?**
 
 * **Usuario final:** Subir prendas rápido, ver su closet, recibir outfits según clima y ocasión, saber si una compra vale la pena y poder borrar sus fotos.
 * **Administrador:** Gestionar categorías y reglas de combinación, revisar errores y monitorear el uso del sistema.
 * **Jurado/escuela (si es proyecto):** Que la lógica de combinación sea explicable y el proyecto sea viable.
 
-# **3. REQUISITOS DEL SISTEMA solución integral.**
+# **3. REQUISITOS DEL SISTEMA solución integral**
 
 * **HW:** Servidor o hosting para la app web, almacenamiento para imágenes; el usuario usa celular o PC con cámara.
 * **Red:** Conexión a internet para consultar la API de clima y acceder a la app; comunicación segura con HTTPS.
 * **SW:** Flask (backend), SQLite o PostgreSQL (base de datos), rembg (quitar fondo), k-means (color dominante) y una API gratuita de clima.
 
-# **4. REQUISITOS DE SOFTWARE FUNCIONES, ENTRADAS, SALIDAS Y REGLAS.**
+# **4. REQUISITOS DE SOFTWARE FUNCIONES, ENTRADAS, SALIDAS Y REGLAS**
 
-* **Funciones:** Registrar prendas, generar conjuntos, filtrar por ocasión y clima, guardar historial de uso, analizar huecos y simular “¿Debo comprarlo?”.**
+* **Funciones:** Registrar prendas, generar conjuntos, filtrar por ocasión y clima, guardar historial de uso, analizar huecos y simular “¿Debo comprarlo?”**
 * **Entradas:** Foto de la prenda, categoría, ocasión (“entrevista”, “clase”, “salida”), ubicación para el clima y prenda que se quiere comprar.**
 * **Salidas:** Closet organizado, outfits sugeridos, prendas olvidadas, número de conjuntos nuevos que daría una prenda y usos necesarios para que valga la pena.**
 * **Reglas:**
